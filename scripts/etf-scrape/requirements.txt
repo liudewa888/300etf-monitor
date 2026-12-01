@@ -1,0 +1,11 @@
+# 抓取脚本依赖（Python 3.9+）
+# 安装：pip install -r scripts/etf-scrape/requirements.txt
+
+# PostgreSQL 驱动
+psycopg[binary]>=3.1.0
+
+# MySQL 驱动（用 MySQL 时必需，PostgreSQL 环境装上也无害）
+PyMySQL>=1.1.0
+
+# 钉钉通知（scripts/push.py 使用）
+requests>=2.28.0

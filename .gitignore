@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.next-build/
+out/
+dist/
+*.tar.gz
+*.log
+.env*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.scrape-tmp/
+
+*.gz
+.next*
